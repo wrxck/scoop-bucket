@@ -1,0 +1,16 @@
+{
+  "version": "0.11.0",
+  "description": "Real-time terminal dashboard for monitoring AI coding agent sessions",
+  "homepage": "https://github.com/wrxck/agenttop",
+  "license": "MIT",
+  "depends": "nodejs",
+  "install_command": "npm install -g agenttop@$version",
+  "bin": "agenttop",
+  "checkver": {
+    "url": "https://registry.npmjs.org/agenttop",
+    "jsonpath": "$['dist-tags'].latest"
+  },
+  "autoupdate": {
+    "url": "https://registry.npmjs.org/agenttop/-/agenttop-$version.tgz"
+  }
+}
